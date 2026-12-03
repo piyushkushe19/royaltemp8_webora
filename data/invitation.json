@@ -1,0 +1,193 @@
+{
+  "couple": {
+    "groomName": "Mayank",
+    "brideName": "Shreya",
+    "groomFullName": "Mayank Vishesh Agrawal",
+    "brideFullName": "Shreya Rajiv Malhotra",
+    "groomParents": "S/o Vishesh & Radhika Agrawal",
+    "brideParents": "D/o Rajiv & Sanya Malhotra",
+    "ampersand": "&",
+    "saveTheDateNames": "Mayank & Shreya",
+    "tagline": "Two hearts, one beautiful journey",
+    "welcomeMessage": "We are thrilled to announce that"
+  },
+
+  "families": {
+    "groomParents": "Vishesh & Radhika Agrawal",
+    "brideParents": "Rajiv & Sanya Malhotra"
+  },
+
+  "wedding": {
+    "date": "2027-11-25T19:00:00+05:30",
+    "displayDate": "25th November 2027",
+    "day": "Thursday",
+    "time": "7:00 PM onwards",
+    "knotLine": "Are tying the knot on",
+    "countdownEnabled": true,
+    "countdownLabels": ["Days", "Hours", "Minutes", "Seconds"],
+    "scratchDate": "25th November",
+    "scratchYear": "2027"
+  },
+
+  "venue": {
+    "name": "Taj Palace, Mumbai",
+    "address": "Apollo Bunder, Colaba, Mumbai, Maharashtra",
+    "city": "Mumbai",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Taj+Mahal+Palace,+Apollo+Bunder,+Colaba,+Mumbai",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=18.921984,72.833044&t=&z=15&ie=UTF8&iwloc=&output=embed"
+  },
+
+  "events": [
+    {
+      "name": "Mehendi",
+      "date": "2027-11-22",
+      "displayDate": "22 November",
+      "time": "11:00 AM onwards",
+      "venue": "Taj Palace, Mumbai",
+      "address": "Apollo Bunder, Colaba, Mumbai",
+      "description": "Henna, laughter & music",
+      "image": "assets/images/gallery-1.jpg",
+      "video": "assets/videos/mehendi.mp4",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Taj+Mahal+Palace,+Apollo+Bunder,+Colaba,+Mumbai",
+      "enabled": true
+    },
+    {
+      "name": "Sangeet",
+      "date": "2027-11-23",
+      "displayDate": "23 November",
+      "time": "8:00 PM onwards",
+      "venue": "Taj Palace, Mumbai",
+      "address": "Apollo Bunder, Colaba, Mumbai",
+      "description": "A night of dance and celebration",
+      "image": "assets/images/gallery-2.jpg",
+      "video": "assets/videos/sangeet.mp4",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Taj+Mahal+Palace,+Apollo+Bunder,+Colaba,+Mumbai",
+      "enabled": true
+    },
+    {
+      "name": "Haldi",
+      "date": "2027-11-24",
+      "displayDate": "24 November",
+      "time": "10:00 AM onwards",
+      "venue": "Taj Palace, Mumbai",
+      "address": "Apollo Bunder, Colaba, Mumbai",
+      "description": "Turmeric & sunshine",
+      "image": "assets/images/gallery-3.jpg",
+      "video": "assets/videos/haldi.mp4",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Taj+Mahal+Palace,+Apollo+Bunder,+Colaba,+Mumbai",
+      "enabled": true
+    },
+    {
+      "name": "Wedding",
+      "date": "2027-11-25",
+      "displayDate": "25 November",
+      "time": "7:00 PM onwards",
+      "venue": "Taj Palace, Mumbai",
+      "address": "Apollo Bunder, Colaba, Mumbai",
+      "description": "The forever vow",
+      "image": "assets/images/gallery-4.jpg",
+      "video": "assets/videos/wedding.mp4",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Taj+Mahal+Palace,+Apollo+Bunder,+Colaba,+Mumbai",
+      "enabled": true
+    }
+  ],
+
+  "gallery": [
+    {
+      "image": "assets/images/gallery-1.jpg",
+      "alt": "Mayank and Shreya memory 1"
+    },
+    {
+      "image": "assets/images/gallery-2.jpg",
+      "alt": "Mayank and Shreya memory 2"
+    },
+    {
+      "image": "assets/images/gallery-3.jpg",
+      "alt": "Mayank and Shreya memory 3"
+    },
+    {
+      "image": "assets/images/gallery-4.jpg",
+      "alt": "Mayank and Shreya memory 4"
+    },
+    {
+      "image": "assets/images/gallery-5.jpg",
+      "alt": "Mayank and Shreya memory 5"
+    }
+  ],
+
+  "media": {
+    "backgroundMusic": "assets/music/wedding.mp3",
+    "heroImage": "assets/images/invite-door.webp",
+    "introVideo": "assets/videos/intro-video.mp4",
+    "floralVine": "assets/images/invite-floral-vine.png",
+    "saveTheDateBackground": "assets/images/dance-night.webp",
+    "venueBackground": "assets/images/taj-palace.webp"
+  },
+
+  "texts": {
+    "pageTitle": "Mayank & Shreya — Wedding Invitation",
+    "metaDescription": "Two hearts one journey a lifetime together. Join us in celebrating the wedding of Mayank and Shreya at Taj Palace, Mumbai.",
+    "doorButton": "You are invited",
+    "inviteEyebrow": "We are thrilled to announce that",
+    "scrollText": "Scroll Down",
+    "saveTheDateEyebrow": "Save the date",
+    "scratchLabel": "Tying the knot on",
+    "scratchHint": "Scratch the golden card",
+    "scratchHintRevealed": "See you there!",
+    "memoriesEyebrow": "A glimpse of us",
+    "memoriesTitle": "Our memories before we create more memories",
+    "memoriesHint": "Swipe to explore",
+    "eventsEyebrow": "The celebrations",
+    "eventsTitle": "Our wedding functions",
+    "eventsHint": "Drag or scroll sideways to see them all",
+    "venueEyebrow": "The venue",
+    "venueTitle": "We are waiting for you at",
+    "directionsLabel": "Get directions",
+    "rsvpEyebrow": "Be our guest",
+    "rsvpTitle": "Kindly respond",
+    "rsvpLede": "Let us know if you'll be celebrating with us. We can't wait to see you there.",
+    "footer": "A little piece of forever, crafted by Webora Digital."
+  },
+
+  "rsvp": {
+    "nameLabel": "Your name",
+    "namePlaceholder": "Full name",
+    "phoneLabel": "Phone number",
+    "phonePlaceholder": "+91 ...",
+    "attendLabel": "Will you attend?",
+    "yesLabel": "Joyfully yes",
+    "noLabel": "Regretfully no",
+    "guestsLabel": "Number of guests",
+    "messageLabel": "A message for the couple",
+    "messagePlaceholder": "Your blessings & wishes...",
+    "sendLabel": "Send RSVP",
+    "sendRegretsLabel": "Send my regrets",
+    "thanksTitle": "Thank you!",
+    "thanksMessage": "Your reply is safely with us. We cannot wait to see you there.",
+    "thanksAgainLabel": "Send another response",
+    "regretsTitle": "You will be missed,",
+    "regretsMessage": "If your plans ever change, your seat will always be here for you.💛",
+    "regretsAgainLabel": "Change my answer",
+    "note": "This is a sample invitation, so replies are not collected. On your own invitation every RSVP arrives straight in your inbox."
+  },
+
+  "contact": {
+    "groomPhone": "+919876543210",
+    "bridePhone": "+919876543211",
+    "whatsappNumber": "+919876543210"
+  },
+
+  "settings": {
+    "showCountdown": true,
+    "showEvents": true,
+    "showGallery": true,
+    "showMap": true,
+    "showFamilyDetails": true,
+    "showMusic": true,
+    "showRSVP": true,
+    "showIntroVideo": true,
+    "showScratchCard": true,
+    "showHearts": true,
+    "heartsCount": 30
+  }
+}
